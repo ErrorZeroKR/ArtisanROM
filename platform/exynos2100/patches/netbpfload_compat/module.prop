@@ -1,0 +1,4 @@
+id=netbpfload_compat
+name=Kernel 5.4 netbpfload compatibility
+author=Ats0c_
+description=Replaces the tethering APEX with one whose netbpfload does not require kernel 5.10

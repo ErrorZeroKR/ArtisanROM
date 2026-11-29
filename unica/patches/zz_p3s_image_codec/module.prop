@@ -1,0 +1,4 @@
+id=zz_p3s_image_codec
+name=Add image_codec.samsung.v2 camera node (p3s)
+author=sunho
+description=Re-adds image_codec.samsung.v2 to the camera VENDOR_LIB_INFO after __floating_feature restores the stock value

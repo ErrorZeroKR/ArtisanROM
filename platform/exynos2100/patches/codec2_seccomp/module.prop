@@ -1,0 +1,4 @@
+id=codec2_seccomp
+name=Allow mremap in Codec2 seccomp policy
+author=Ats0c_
+description=Relaxes the vendor Codec2 seccomp mremap rule needed by the Android 16 libc

@@ -1,0 +1,5 @@
+id=zz_stage_eq_fix
+name=Fix upper speaker (remove duplicate SoundBoosterEQ in sub1 integ-post)
+author=local
+description=Remove STAGE_EFFECT_SOUNDBOOSTER_EQ from integ-post in stage_policy.conf
+abi64_only

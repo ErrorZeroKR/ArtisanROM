@@ -1,0 +1,4 @@
+id=zz_ce_unlock_compat
+name=CE unlock compatibility (first_api_level)
+author=sunho
+description=Skip the legacy HAT token path in LockSettingsService so the newer vold can unlock CE storage after PIN entry

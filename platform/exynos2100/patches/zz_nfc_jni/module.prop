@@ -1,0 +1,4 @@
+id=zz_nfc_jni
+name=NFC modern JNI for NXP SN100U legacy-layout target
+author=sunho
+description=Add the API 36 NFC JNI, NFC HIDL interface libs and ISehNfc 2.0 to /system so SecNfc can create NfcAdapter on p3s
