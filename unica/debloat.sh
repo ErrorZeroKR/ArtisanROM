@@ -73,8 +73,6 @@ system/priv-app/BCService
 
 # Gaming Hub
 SYSTEM_DEBLOAT+="
-system/etc/permissions/privapp-permissions-com.samsung.android.game.gamehome.xml
-system/priv-app/GameHome
 "
 
 ADD_TO_WORK_DIR "pa2qxxx" "system" \
@@ -83,12 +81,10 @@ ADD_TO_WORK_DIR "pa2qxxx" "system" \
 
 # Gemini shortcut
 PRODUCT_DEBLOAT+="
-app/BardShell
 "
 
 # Gmail
 PRODUCT_DEBLOAT+="
-app/Gmail2
 "
 
 # Google Assistant shortcut
@@ -103,7 +99,6 @@ app/DuoStub
 
 # Google Maps
 PRODUCT_DEBLOAT+="
-app/Maps
 "
 
 # Google PAI (Play Autoinstall)
@@ -136,12 +131,6 @@ system/app/KidsHome_Installer
 
 # Bixby
 SYSTEM_DEBLOAT+="
-system/priv-app/Bixby
-system/app/BixbyWakeup
-system/etc/preferred-apps/com.samsung.android.bixby.agent.xml
-system/etc/permissions/privapp-permissions-com.samsung.android.bixby.agent.xml
-system/etc/permissions/privapp-permissions-com.samsung.android.bixby.wakeup.xml
-system/etc/permissions/signature-permissions-com.samsung.android.bixby.agent.xml
 "
 
 # LED Cover Service
@@ -170,8 +159,6 @@ system/priv-app/FBServices
 
 # Microsoft OneDrive
 SYSTEM_DEBLOAT+="
-system/etc/permissions/privapp-permissions-com.microsoft.skydrive.xml
-system/priv-app/OneDrive_Samsung_v3
 "
 
 # My Galaxy
@@ -326,10 +313,8 @@ system/etc/sysconfig/feature-a11y-preload-voacc.xml
 
 # YouTube
 PRODUCT_DEBLOAT+="
-app/YouTube
 "
 
 # Google Chrome
 PRODUCT_DEBLOAT+="
-app/Chrome64
 "
