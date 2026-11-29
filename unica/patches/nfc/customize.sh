@@ -14,6 +14,13 @@ _IMPORT_LEGACY_NXP_JNI()
     local MODERN_JNI="$SRC_DIR/prebuilts/samsung/pa3qzcx/system/lib64/libnfc_nci_jni.so"
 
     if [ ! -f "$FW_DIR/$TARGET_FIRMWARE_PATH/system/$CORE_PATH" ]; then
+        # Newer NXP layout (e.g. S21 Ultra): the NFC core lives in /vendor
+        # (nfc_nci_<variant>.so) instead of /system, so the legacy JNI/core
+        # import is not needed.
+        if [ -f "$FW_DIR/$TARGET_FIRMWARE_PATH/vendor/lib64/nfc_nci_${NXP_VARIANT}.so" ]; then
+            LOG "- Target NFC core is in /vendor, skipping legacy $ABI_DIR import"
+            return 0
+        fi
         _LOG "Missing direct NFC dependency in target firmware: $CORE_PATH"
         return 1
     fi
